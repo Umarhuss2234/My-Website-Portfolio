@@ -4,7 +4,7 @@ const projects = {
     title: "Cold-Chain Operations Portal",
     summary:
       "A complete serverless application for recording temperature readings, identifying excursions and triggering event-driven alerts.",
-    cover: "assets/images/encon-care-logo.webp",
+    cover: "./assets/images/encon-care-logo.webp",
     coverAlt: "Encon Pharma logo",
     status: "Completed",
     period: "Aug–Sep 2026",
@@ -19,10 +19,10 @@ const projects = {
       "Built the frontend with Next.js, TypeScript, Tailwind CSS and TanStack Query, then deployed it through AWS Amplify.",
       "Presented the final system to the wider development team and gained exposure to Encon's real architecture, environments and development workflow."
     ],
-    video: "assets/videos/encon-demo.mp4",
+    video: "./assets/videos/encon-demo.mp4",
     gallery: [
-      { src: "assets/images/encon-workspace.webp", alt: "Encon development workspace", caption: "The professional development environment during the internship." },
-      { src: "assets/images/encon-sign.webp", alt: "Encon Pharma office sign", caption: "Encon Pharma — the setting for the six-week internship." }
+      { src: "./assets/images/encon-workspace.webp", alt: "Encon development workspace", caption: "The professional development environment during the internship." },
+      { src: "./assets/images/encon-sign.webp", alt: "Encon Pharma office sign", caption: "Encon Pharma — the setting for the six-week internship." }
     ],
     links: [
       { label: "View GitHub repository", href: "https://github.com/Umarhuss2234/Encon-Project" }
@@ -33,7 +33,7 @@ const projects = {
     title: "Groot AI Interview Platform",
     summary:
       "A tailored, real-time mock interview experience built in one hackathon — and winner of the Best Use of ElevenLabs award.",
-    cover: "assets/images/groot-event-poster.webp",
+    cover: "./assets/images/groot-event-poster.webp",
     coverAlt: "Bradford Agentic AI Hackathon event poster",
     status: "Completed · Award winner",
     period: "3 October 2026",
@@ -48,12 +48,12 @@ const projects = {
       "Tested whether the agent referred back to the candidate data and questioned exaggerated or inconsistent claims.",
       "Pitched the final product to the room; the project won Best Use of ElevenLabs."
     ],
-    video: "assets/videos/groot-demo.mp4",
+    video: "./assets/videos/groot-demo.mp4",
     gallery: [
-      { src: "assets/images/groot-planning.webp", alt: "The Groot team planning the product", caption: "Planning the product flow and interview experience." },
-      { src: "assets/images/groot-building.webp", alt: "The Groot team developing the application", caption: "Building the application during the hackathon." },
-      { src: "assets/images/groot-testing.webp", alt: "Testing the Groot application", caption: "Testing the interview workflow and AI response behaviour." },
-      { src: "assets/images/groot-event.webp", alt: "Bradford Agentic AI Hackathon attendees", caption: "The Bradford Agentic AI Hackathon at the University of Bradford." }
+      { src: "./assets/images/groot-planning.webp", alt: "The Groot team planning the product", caption: "Planning the product flow and interview experience." },
+      { src: "./assets/images/groot-building.webp", alt: "The Groot team developing the application", caption: "Building the application during the hackathon." },
+      { src: "./assets/images/groot-testing.webp", alt: "Testing the Groot application", caption: "Testing the interview workflow and AI response behaviour." },
+      { src: "./assets/images/groot-event.webp", alt: "Bradford Agentic AI Hackathon attendees", caption: "The Bradford Agentic AI Hackathon at the University of Bradford." }
     ],
     links: [
       { label: "View GitHub repository", href: "https://github.com/Umarhuss2234/Hackerthon_Projects" }
@@ -64,7 +64,7 @@ const projects = {
     title: "WebHub — My First Website",
     summary:
       "My first coding experience: a multi-page website planned, documented and hand-coded for a college web-development unit.",
-    cover: "assets/images/webhub-homepage.webp",
+    cover: "./assets/images/webhub-homepage.webp",
     coverAlt: "The WebHub website homepage",
     status: "Completed",
     period: "College project",
@@ -81,7 +81,7 @@ const projects = {
     ],
     video: null,
     visualLink: {
-      src: "assets/images/webhub-homepage.webp",
+      src: "./assets/images/webhub-homepage.webp",
       alt: "WebHub homepage",
       href: "https://umarhuss2234.github.io/Collage-Project/",
       label: "Visit the live WebHub website"
@@ -97,7 +97,7 @@ const projects = {
     title: "Mirfield Auto Spares Website Security",
     summary:
       "Strengthening a local company's existing PHP website through secure backups, vulnerability assessment and practical security improvements.",
-    cover: "assets/images/mirfield-auto-spares-logo.png",
+    cover: "./assets/images/mirfield-auto-spares-logo.png",
     coverAlt: "Mirfield Automotive Spares company logo",
     status: "Ongoing security project",
     period: "2026 · Ongoing",
@@ -118,6 +118,37 @@ const projects = {
       { label: "Open company website", href: "https://mirfieldautospares.co.uk/" },
       { label: "View GitHub repository", href: "https://github.com/Umarhuss2234/Cybersecurity-Project-MirfieldAutoSparesLTD-Website" }
     ],
+  },
+  honeypot: {
+    kicker: "Independent cybersecurity project · Cloud security",
+    title: "Pot of Greed — AWS Honeypot",
+    summary:
+      "An AWS-hosted honeypot that collected approximately 1,000 events from real-world network activity, developing my skills in threat monitoring and log analysis.",
+    cover: "./assets/images/honeypot-cover.webp",
+    coverAlt: "Honeypot cyber security illustration",
+    status: "Completed",
+    period: "December 2026",
+    focus: "AWS · Linux · SIEM · Threat monitoring",
+    story:
+      "I wanted to go beyond simulated cybersecurity exercises and understand what happens when services are exposed to the internet. I built Pot of Greed, an AWS-hosted honeypot named after the Yu-Gi-Oh! card, using a dedicated VirtualBox environment to manage and test the deployment. I used Kibana and raw logs to investigate incoming connections, observe real-world probing and understand how network activity becomes security telemetry. This project strengthened my understanding of cloud security, defensive monitoring and the importance of interpreting evidence accurately.",
+    points: [
+      "Deployed the honeypot on an Ubuntu EC2 instance within a dedicated AWS VPC, with encrypted storage and security group controls.",
+      "Configured key-based SSH access, disabled direct root login and password authentication, restricted management access and limited outbound connections.",
+      "Installed and monitored the honeypot platform using Docker, Elasticsearch, Logstash and Kibana.",
+      "Validated the logging pipeline through a controlled connection to my own decoy SSH service, comparing raw Cowrie logs with the dashboard.",
+      "Analysed approximately 1,000 recorded events, with most activity directed at the SMB decoy, distinguishing recorded events from unique attacks or successful compromises.",
+      "Reviewed the real server's authentication logs, then restricted public access and stopped the instance after monitoring."
+    ],
+    video: "./assets/videos/honeypot-demo.mp4",
+    gallery: [
+      { src: "./assets/images/honeypot-dashboard.webp", alt: "Pot of Greed monitoring dashboard and project overview", caption: "Live monitoring overview — approximately 1,000 recorded events." },
+      { src: "./assets/images/honeypot-ssh-details.webp", alt: "Cowrie SSH client event logs", caption: "Inspecting recorded SSH client details and key exchange information." },
+      { src: "./assets/images/honeypot-virtual-machine.webp", alt: "Dedicated VirtualBox virtual machine", caption: "The dedicated virtual machine used to manage and test the AWS deployment." },
+      { src: "./assets/images/honeypot-inbound-rules.webp", alt: "AWS security group inbound rules", caption: "Selected decoy service rules, with management access restricted." }
+    ],
+    links: [
+      { label: "View GitHub repository", href: "https://github.com/Umarhuss2234/Honeypot-Project" }
+    ]
   }
 };
 
@@ -127,13 +158,147 @@ const siteNav = document.querySelector(".site-nav");
 const dialog = document.querySelector("[data-project-dialog]");
 const closeDialogButton = document.querySelector("[data-dialog-close]");
 const videoSection = document.querySelector("[data-dialog-video-section]");
+const videoHint = document.querySelector("[data-dialog-video-hint]");
 const visualLinkSection = document.querySelector("[data-dialog-visual-link-section]");
 const visualLink = document.querySelector("[data-dialog-visual-link]");
 const visualLinkImage = document.querySelector("[data-dialog-visual-link-image]");
 const visualLinkLabel = document.querySelector("[data-dialog-visual-link-label]");
 const gallerySection = document.querySelector("[data-dialog-gallery-section]");
 const projectVideo = document.querySelector("[data-dialog-video]");
+const videoPlayer = document.querySelector("[data-video-player]");
+const videoPlay = document.querySelector("[data-video-play]");
+const videoCenter = document.querySelector("[data-video-center]");
+const videoSeek = document.querySelector("[data-video-seek]");
+const videoTime = document.querySelector("[data-video-time]");
+const videoVolume = document.querySelector("[data-video-volume]");
+const videoMute = document.querySelector("[data-video-mute]");
+const videoFullscreen = document.querySelector("[data-video-fullscreen]");
+const videoMessage = document.querySelector("[data-video-message]");
 let lastTrigger = null;
+let videoLoadController = null;
+let videoObjectUrl = null;
+let playWhenReady = false;
+let scrubbing = false;
+let lastVolume = 1;
+
+const formatVideoTime = (seconds) => {
+  const value = Number.isFinite(seconds) ? Math.max(0, Math.floor(seconds)) : 0;
+  return `${Math.floor(value / 60)}:${String(value % 60).padStart(2, "0")}`;
+};
+const syncVideoControls = () => {
+  const playing = !projectVideo.paused && !projectVideo.ended;
+  videoPlay.textContent = playing ? "Ⅱ" : "▶";
+  videoPlay.setAttribute("aria-label", playing ? "Pause video" : "Play video");
+  videoCenter.hidden = playing;
+  videoCenter.classList.toggle("is-paused", projectVideo.paused && !projectVideo.ended && projectVideo.played.length > 0);
+  const duration = Number.isFinite(projectVideo.duration) ? projectVideo.duration : 0;
+  videoSeek.max = duration || 1;
+  videoSeek.disabled = !duration;
+  if (!scrubbing) videoSeek.value = projectVideo.currentTime || 0;
+  videoTime.textContent = `${formatVideoTime(scrubbing ? Number(videoSeek.value) : projectVideo.currentTime)} / ${formatVideoTime(duration)}`;
+  videoVolume.value = projectVideo.muted ? 0 : projectVideo.volume;
+  videoMute.textContent = projectVideo.muted || !projectVideo.volume ? "🔇" : "🔊";
+  videoMute.setAttribute("aria-label", projectVideo.muted || !projectVideo.volume ? "Unmute video" : "Mute video");
+};
+const toggleVideoPlay = () => {
+  if (!projectVideo.getAttribute("src")) {
+    playWhenReady = !playWhenReady;
+    videoMessage.textContent = playWhenReady ? "Loading video…" : "";
+    videoMessage.hidden = !playWhenReady;
+    return;
+  }
+  if (!projectVideo.paused) { projectVideo.pause(); return; }
+  videoMessage.hidden = true;
+  projectVideo.play().catch(() => {
+    videoMessage.textContent = "The video could not start. Please try again.";
+    videoMessage.hidden = false;
+    syncVideoControls();
+  });
+};
+const seekVideo = (time) => {
+  if (Number.isFinite(projectVideo.duration) && projectVideo.duration > 0) {
+    projectVideo.currentTime = Math.min(projectVideo.duration, Math.max(0, time));
+    syncVideoControls();
+  }
+};
+videoPlay.addEventListener("click", toggleVideoPlay);
+videoCenter.addEventListener("click", toggleVideoPlay);
+projectVideo.addEventListener("click", toggleVideoPlay);
+document.querySelector("[data-video-back]").addEventListener("click", () => seekVideo(projectVideo.currentTime - 10));
+document.querySelector("[data-video-forward]").addEventListener("click", () => seekVideo(projectVideo.currentTime + 10));
+videoSeek.addEventListener("pointerdown", () => { scrubbing = true; videoPlayer.classList.add("is-scrubbing"); });
+const finishScrub = () => {
+  if (!scrubbing) return;
+  const target = Number(videoSeek.value);
+  scrubbing = false;
+  videoPlayer.classList.remove("is-scrubbing");
+  seekVideo(target);
+};
+window.addEventListener("pointerup", finishScrub);
+window.addEventListener("pointercancel", finishScrub);
+videoSeek.addEventListener("input", () => { if (scrubbing) syncVideoControls(); else seekVideo(Number(videoSeek.value)); });
+videoSeek.addEventListener("change", () => { if (!scrubbing) seekVideo(Number(videoSeek.value)); });
+videoVolume.addEventListener("input", () => { const volume = Number(videoVolume.value); if (volume > 0) lastVolume = volume; projectVideo.volume = volume; projectVideo.muted = volume === 0; syncVideoControls(); });
+videoMute.addEventListener("click", () => { if (projectVideo.muted || !projectVideo.volume) { projectVideo.volume = lastVolume || 1; projectVideo.muted = false; } else { lastVolume = projectVideo.volume; projectVideo.muted = true; } syncVideoControls(); });
+["loadedmetadata", "durationchange", "timeupdate", "play", "pause", "ended", "volumechange", "emptied"].forEach((name) => projectVideo.addEventListener(name, syncVideoControls));
+const clearVideo = () => {
+  videoLoadController?.abort();
+  videoLoadController = null;
+  playWhenReady = false;
+  scrubbing = false;
+  videoPlayer.classList.remove("is-scrubbing");
+  projectVideo.pause();
+  projectVideo.removeAttribute("src");
+  projectVideo.load();
+  if (videoObjectUrl) { URL.revokeObjectURL(videoObjectUrl); videoObjectUrl = null; }
+  videoMessage.hidden = true;
+  syncVideoControls();
+};
+const loadVideo = async (project) => {
+  clearVideo();
+  projectVideo.poster = project.cover;
+  const controller = new AbortController();
+  videoLoadController = controller;
+  try {
+    // A local Blob makes the entire timeline seekable even on hosts that do not serve byte ranges.
+    const response = await fetch(project.video, { signal: controller.signal });
+    if (!response.ok) throw new Error("Video request failed");
+    const blob = await response.blob();
+    if (controller.signal.aborted) return;
+    videoObjectUrl = URL.createObjectURL(blob.type.startsWith("video/") ? blob : new Blob([blob], { type: "video/mp4" }));
+    projectVideo.src = videoObjectUrl;
+  } catch (error) {
+    if (controller.signal.aborted) return;
+    projectVideo.src = project.video;
+  }
+  projectVideo.load();
+  if (playWhenReady) { playWhenReady = false; toggleVideoPlay(); }
+};
+const syncVideoFullscreen = () => {
+  const expanded = document.fullscreenElement === videoPlayer || dialog.classList.contains("video-expanded");
+  videoFullscreen.textContent = expanded ? "⤡" : "⛶";
+  videoFullscreen.setAttribute("aria-label", expanded ? "Exit fullscreen" : "Fullscreen");
+  videoFullscreen.title = expanded ? "Exit fullscreen" : "Fullscreen";
+};
+const toggleVideoFullscreen = async () => {
+  if (dialog.classList.contains("video-expanded")) dialog.classList.remove("video-expanded");
+  else if (document.fullscreenElement === videoPlayer) await document.exitFullscreen();
+  else {
+    try {
+      if (!videoPlayer.requestFullscreen) throw new Error("Fullscreen unavailable");
+      await videoPlayer.requestFullscreen();
+    } catch { dialog.classList.add("video-expanded"); }
+  }
+  syncVideoFullscreen();
+};
+videoFullscreen.addEventListener("click", toggleVideoFullscreen);
+document.addEventListener("fullscreenchange", syncVideoFullscreen);
+videoPlayer.addEventListener("keydown", (event) => {
+  if (event.target !== videoPlayer && event.target !== projectVideo) return;
+  const actions = { " ": toggleVideoPlay, k: toggleVideoPlay, ArrowLeft: () => seekVideo(projectVideo.currentTime - 10), ArrowRight: () => seekVideo(projectVideo.currentTime + 10), f: toggleVideoFullscreen, m: () => videoMute.click() };
+  const action = actions[event.key];
+  if (action) { event.preventDefault(); action(); }
+});
 
 document.querySelector("[data-year]").textContent = new Date().getFullYear();
 
@@ -203,15 +368,19 @@ const populateProjectDialog = (project) => {
   );
 
   if (project.video) {
-    projectVideo.src = project.video;
-    projectVideo.removeAttribute("poster");
-    projectVideo.load();
+    videoPlayer.hidden = false;
+    videoMessage.hidden = true;
+    projectVideo.hidden = false;
+    videoHint.textContent = "Use the controls to play with sound";
+    loadVideo(project);
     videoSection.hidden = false;
   } else {
-    projectVideo.removeAttribute("src");
+    videoPlayer.hidden = true;
+    clearVideo();
     projectVideo.removeAttribute("poster");
-    projectVideo.load();
-    videoSection.hidden = true;
+    projectVideo.hidden = true;
+    videoHint.textContent = project.videoPending ? "Video coming soon" : "Use the controls to play with sound";
+    videoSection.hidden = !project.videoPending;
   }
 
   if (project.visualLink) {
@@ -254,17 +423,25 @@ document.querySelectorAll("[data-project]").forEach((card) => {
     populateProjectDialog(project);
     document.body.classList.add("dialog-open");
     dialog.showModal();
+    dialog.scrollTop = 0;
+    closeDialogButton.focus({ preventScroll: true });
+    dialog.scrollTop = 0;
+    requestAnimationFrame(() => { if (dialog.open) dialog.scrollTop = 0; });
   });
 });
 
 const closeProjectDialog = () => {
-  projectVideo.pause();
+  dialog.classList.remove("video-expanded");
+  if (document.fullscreenElement === videoPlayer) document.exitFullscreen().catch(() => {});
+  syncVideoFullscreen();
+  clearVideo();
   dialog.close();
 };
 
 closeDialogButton.addEventListener("click", closeProjectDialog);
 
 dialog.addEventListener("click", (event) => {
+  if (event.target !== dialog || document.fullscreenElement || dialog.classList.contains("video-expanded")) return;
   const rect = dialog.getBoundingClientRect();
   const isOutside =
     event.clientX < rect.left ||
@@ -276,14 +453,14 @@ dialog.addEventListener("click", (event) => {
 
 dialog.addEventListener("close", () => {
   document.body.classList.remove("dialog-open");
-  projectVideo.pause();
-  projectVideo.removeAttribute("src");
-  projectVideo.load();
-  lastTrigger?.focus();
+  clearVideo();
+  dialog.scrollTop = 0;
+  lastTrigger?.focus({ preventScroll: true });
 });
 
 dialog.addEventListener("cancel", (event) => {
   event.preventDefault();
+  if (dialog.classList.contains("video-expanded")) { dialog.classList.remove("video-expanded"); syncVideoFullscreen(); return; }
   closeProjectDialog();
 });
 
@@ -325,163 +502,3 @@ techRail?.addEventListener("focusout", () => {
     if (!techRail.contains(document.activeElement)) restoreTechnology();
   }, 0);
 });
-
-const honorsCarousel = document.querySelector("[data-honors-carousel]");
-
-if (honorsCarousel) {
-  const track = honorsCarousel.querySelector("[data-honors-track]");
-  const viewport = honorsCarousel.querySelector(".honors-viewport");
-  const slides = [...honorsCarousel.querySelectorAll("[data-honor-slide]")];
-  const dotsContainer = honorsCarousel.querySelector("[data-honor-dots]");
-  const previousButton = honorsCarousel.querySelector("[data-honor-previous]");
-  const nextButton = honorsCarousel.querySelector("[data-honor-next]");
-  const currentLabel = honorsCarousel.querySelector("[data-honor-current]");
-  const totalLabel = honorsCarousel.querySelector("[data-honor-total]");
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const wideLayout = window.matchMedia("(min-width: 901px)");
-  const duration = 6000;
-  let currentPage = 0;
-  let currentVisibleCount = wideLayout.matches ? 2 : 1;
-  let dots = [];
-  let autoplayTimer = null;
-  let isPaused = false;
-  let touchStartX = 0;
-
-  totalLabel.textContent = String(slides.length).padStart(2, "0");
-
-  const showPage = (nextPage, userInitiated = false) => {
-    const pageCount = Math.ceil(slides.length / currentVisibleCount);
-    currentPage = (nextPage + pageCount) % pageCount;
-    const gap = Number.parseFloat(window.getComputedStyle(track).columnGap) || 0;
-    const offset = currentPage * (viewport.clientWidth + gap);
-    const firstVisible = currentPage * currentVisibleCount;
-    const lastVisible = Math.min(firstVisible + currentVisibleCount, slides.length);
-
-    track.style.transform = `translate3d(-${offset}px, 0, 0)`;
-    currentLabel.textContent = currentVisibleCount === 2
-      ? `${String(firstVisible + 1).padStart(2, "0")}–${String(lastVisible).padStart(2, "0")}`
-      : String(firstVisible + 1).padStart(2, "0");
-    viewport.setAttribute("aria-live", userInitiated ? "polite" : "off");
-
-    slides.forEach((slide, index) => {
-      const isActive = index >= firstVisible && index < lastVisible;
-      slide.classList.toggle("is-active", isActive);
-      slide.setAttribute("aria-hidden", String(!isActive));
-      if ("inert" in slide) slide.inert = !isActive;
-    });
-
-    dots.forEach((dot, index) => {
-      const isActive = index === currentPage;
-      dot.classList.toggle("is-active", isActive);
-      dot.setAttribute("aria-current", isActive ? "true" : "false");
-    });
-  };
-
-  const buildDots = (firstVisibleIndex = 0) => {
-    currentVisibleCount = wideLayout.matches ? 2 : 1;
-    const pageCount = Math.ceil(slides.length / currentVisibleCount);
-    currentPage = Math.min(Math.floor(firstVisibleIndex / currentVisibleCount), pageCount - 1);
-    dotsContainer.replaceChildren();
-
-    dots = Array.from({ length: pageCount }, (_, pageIndex) => {
-      const button = document.createElement("button");
-      const firstIndex = pageIndex * currentVisibleCount;
-      const titles = slides
-        .slice(firstIndex, firstIndex + currentVisibleCount)
-        .map((slide) => slide.querySelector("h3")?.textContent)
-        .filter(Boolean)
-        .join(" and ");
-
-      button.type = "button";
-      button.setAttribute("aria-label", `Show ${titles || `achievements ${pageIndex + 1}`}`);
-      button.addEventListener("click", () => {
-        showPage(pageIndex, true);
-        startAutoplay();
-      });
-      dotsContainer.append(button);
-      return button;
-    });
-
-    showPage(currentPage);
-  };
-
-  const stopAutoplay = () => {
-    window.clearTimeout(autoplayTimer);
-    autoplayTimer = null;
-    honorsCarousel.classList.remove("is-playing");
-  };
-
-  const startAutoplay = () => {
-    stopAutoplay();
-    if (isPaused || reducedMotion.matches || document.hidden) return;
-
-    void honorsCarousel.offsetWidth;
-    honorsCarousel.classList.add("is-playing");
-    autoplayTimer = window.setTimeout(() => {
-      showPage(currentPage + 1);
-      startAutoplay();
-    }, duration);
-  };
-
-  previousButton.addEventListener("click", () => {
-    showPage(currentPage - 1, true);
-    startAutoplay();
-  });
-
-  nextButton.addEventListener("click", () => {
-    showPage(currentPage + 1, true);
-    startAutoplay();
-  });
-
-  honorsCarousel.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") previousButton.click();
-    if (event.key === "ArrowRight") nextButton.click();
-  });
-
-  honorsCarousel.addEventListener("pointerenter", () => {
-    isPaused = true;
-    stopAutoplay();
-  });
-
-  honorsCarousel.addEventListener("pointerleave", () => {
-    isPaused = false;
-    startAutoplay();
-  });
-
-  honorsCarousel.addEventListener("focusin", () => {
-    isPaused = true;
-    stopAutoplay();
-  });
-
-  honorsCarousel.addEventListener("focusout", () => {
-    window.setTimeout(() => {
-      if (!honorsCarousel.contains(document.activeElement)) {
-        isPaused = false;
-        startAutoplay();
-      }
-    }, 0);
-  });
-
-  viewport.addEventListener("touchstart", (event) => {
-    touchStartX = event.changedTouches[0].clientX;
-  }, { passive: true });
-
-  viewport.addEventListener("touchend", (event) => {
-    const distance = event.changedTouches[0].clientX - touchStartX;
-    if (Math.abs(distance) < 45) return;
-    showPage(currentPage + (distance < 0 ? 1 : -1), true);
-    startAutoplay();
-  }, { passive: true });
-
-  reducedMotion.addEventListener("change", startAutoplay);
-  document.addEventListener("visibilitychange", startAutoplay);
-  wideLayout.addEventListener("change", () => {
-    const firstVisibleIndex = currentPage * currentVisibleCount;
-    buildDots(firstVisibleIndex);
-    startAutoplay();
-  });
-  window.addEventListener("resize", () => showPage(currentPage));
-
-  buildDots();
-  startAutoplay();
-}

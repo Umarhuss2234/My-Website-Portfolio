@@ -9,9 +9,9 @@
     />
     <meta name="theme-color" content="#0a1324" />
     <title>Umar Hussain | IT Portfolio</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css?v=case-player-4" />
+    <script src="./script.js?v=case-player-4" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -36,6 +36,7 @@
         <a href="#experience">Experience</a>
         <a href="#credentials">Credentials</a>
         <a href="#beyond">Extra Curriculars</a>
+        <a href="#tryhackme">TryHackMe</a>
         <a class="nav-cta" href="#contact">Let's connect</a>
       </nav>
     </header>
@@ -60,7 +61,7 @@
             </div>
             <div class="portrait-frame">
               <img
-                src="assets/images/umar-split-portrait.webp"
+                src="./assets/images/umar-split-portrait.webp"
                 alt="Umar Hussain portrayed half realistically and half as a painted illustration"
                 width="1672"
                 height="942"
@@ -92,7 +93,7 @@
 
           <div class="project-grid">
             <button class="project-card project-card-encon reveal" type="button" data-project="encon">
-              <img src="assets/images/encon-care-logo.webp" alt="Encon Pharma logo" loading="lazy" />
+              <img src="./assets/images/encon-care-logo.webp" alt="Encon Pharma logo" loading="lazy" />
               <span class="project-shade" aria-hidden="true"></span>
               <span class="project-meta">AWS · Terraform · Full stack</span>
               <span class="project-title">Cold-Chain Operations Portal</span>
@@ -101,7 +102,7 @@
 
             <button class="project-card project-card-groot reveal" type="button" data-project="groot" data-delay="1">
               <img
-                src="assets/images/groot-event-poster.webp"
+                src="./assets/images/groot-event-poster.webp"
                 alt="Bradford Agentic AI Hackathon event poster"
                 loading="lazy"
               />
@@ -113,7 +114,7 @@
             </button>
 
             <button class="project-card project-card-webhub reveal" type="button" data-project="webhub">
-              <img src="assets/images/webhub-homepage.webp" alt="The WebHub website homepage" loading="lazy" />
+              <img src="./assets/images/webhub-homepage.webp" alt="The WebHub website homepage" loading="lazy" />
               <span class="project-shade" aria-hidden="true"></span>
               <span class="project-meta">HTML · CSS · JavaScript · PHP</span>
               <span class="project-title">WebHub — My First Website</span>
@@ -122,7 +123,7 @@
 
             <button class="project-card project-card-mirfield reveal" type="button" data-project="mirfield" data-delay="1">
               <img
-                src="assets/images/mirfield-auto-spares-logo.png"
+                src="./assets/images/mirfield-auto-spares-logo.png"
                 alt="Mirfield Automotive Spares company logo"
                 loading="lazy"
               />
@@ -130,6 +131,15 @@
               <span class="status-chip">Cybersecurity project</span>
               <span class="project-meta">PHP · Web security · Secure backups</span>
               <span class="project-title">Mirfield Auto Spares Website Security</span>
+              <span class="project-action">View case study <span aria-hidden="true">↗</span></span>
+            </button>
+
+            <button class="project-card project-card-honeypot reveal" type="button" data-project="honeypot">
+              <img src="./assets/images/honeypot-cover.webp" alt="Honeypot cyber security illustration" loading="lazy" />
+              <span class="project-shade" aria-hidden="true"></span>
+              <span class="status-chip">Cybersecurity project</span>
+              <span class="project-meta">AWS · Linux · Threat monitoring</span>
+              <span class="project-title">Pot of Greed — AWS Honeypot</span>
               <span class="project-action">View case study <span aria-hidden="true">↗</span></span>
             </button>
           </div>
@@ -338,7 +348,7 @@
                 <span class="tech-symbol tech-php" aria-hidden="true">php</span><span class="tech-label">PHP</span>
               </button>
               <button class="tech-badge" type="button" data-tech="Linux" data-description="Systems &amp; cybersecurity — Kali Linux virtual machines, command-line practice and hands-on security labs.">
-                <span class="tech-symbol tech-linux" aria-hidden="true"><img src="assets/linux-tux.png" alt="" /></span><span class="tech-label">Linux</span>
+                <span class="tech-symbol tech-linux" aria-hidden="true"><img src="./assets/linux-tux.png" alt="" /></span><span class="tech-label">Linux</span>
               </button>
             </div>
             <div class="tech-readout" aria-live="polite">
@@ -399,7 +409,7 @@
               >
                 <img
                   class="certificate-preview"
-                  src="assets/images/certificate-foundations.webp"
+                  src="./assets/images/certificate-foundations.webp"
                   alt="Foundations of Cybersecurity certificate preview"
                   loading="lazy"
                 />
@@ -415,7 +425,7 @@
               >
                 <img
                   class="certificate-preview"
-                  src="assets/images/certificate-aws.webp"
+                  src="./assets/images/certificate-aws.webp"
                   alt="AWS Cloud Technical Essentials certificate preview"
                   loading="lazy"
                 />
@@ -431,7 +441,7 @@
               >
                 <img
                   class="certificate-preview"
-                  src="assets/images/certificate-crash-python.webp"
+                  src="./assets/images/certificate-crash-python.webp"
                   alt="Crash Course on Python certificate preview"
                   loading="lazy"
                 />
@@ -447,7 +457,7 @@
               >
                 <img
                   class="certificate-preview"
-                  src="assets/images/certificate-python-everybody.webp"
+                  src="./assets/images/certificate-python-everybody.webp"
                   alt="Programming for Everybody certificate preview"
                   loading="lazy"
                 />
@@ -483,21 +493,22 @@
             </p>
           </div>
 
-          <div class="honors-carousel reveal" data-honors-carousel>
-            <div class="honors-viewport" aria-live="polite">
+          <div class="honors-carousel" data-honors-carousel role="region" aria-roledescription="carousel" aria-label="Extra curricular achievements">
+            <input class="sr-only honors-pause" type="checkbox" id="honors-pause" />
+            <div class="honors-viewport" aria-live="off" tabindex="0" aria-label="Achievements, horizontally scrolling">
               <div class="honors-track" data-honors-track>
                 <article class="honor-card is-active" data-honor-slide>
                   <div class="honor-media honor-media-stack">
                     <figure>
                       <img
-                        src="assets/images/honor-cidx-ctf.webp"
+                        src="./assets/images/honor-cidx-ctf.webp"
                         alt="CIDX Europe 2026 Capture The Flag certificate presented to Umar Hussain"
                         loading="lazy"
                       />
                     </figure>
                     <figure>
                       <img
-                        src="assets/images/honor-cidx-participation.webp"
+                        src="./assets/images/honor-cidx-participation.webp"
                         alt="CIDX Europe 2026 Certificate of Participation presented to Umar Hussain"
                         loading="lazy"
                       />
@@ -517,7 +528,7 @@
                 <article class="honor-card" data-honor-slide>
                   <div class="honor-media">
                     <img
-                      src="assets/images/honor-elevenlabs.webp"
+                      src="./assets/images/honor-elevenlabs.webp"
                       alt="Best Use of ElevenLabs award certificate from the Bradford Agentic AI Hackathon"
                       loading="lazy"
                     />
@@ -553,7 +564,7 @@
                 <article class="honor-card" data-honor-slide>
                   <div class="honor-media">
                     <img
-                      src="assets/images/honor-muay-thai.webp"
+                      src="./assets/images/honor-muay-thai.webp"
                       alt="Medals earned through Muay Thai interclub competitions"
                       loading="lazy"
                     />
@@ -572,7 +583,7 @@
                 <article class="honor-card" data-honor-slide>
                   <div class="honor-media">
                     <img
-                      src="assets/images/honor-deputy-head.webp"
+                      src="./assets/images/honor-deputy-head.webp"
                       alt="Deputy Head’s Award presented to Umar Hussain for fundraising"
                       loading="lazy"
                     />
@@ -608,7 +619,7 @@
                 <article class="honor-card" data-honor-slide>
                   <div class="honor-media honor-media-portrait">
                     <img
-                      src="assets/images/honor-black-belt.webp"
+                      src="./assets/images/honor-black-belt.webp"
                       alt="Karate 1st Dan Black Belt certificate awarded to Umar Hussain"
                       loading="lazy"
                     />
@@ -628,14 +639,181 @@
                   <div class="honor-media honor-media-gallery">
                     <figure>
                       <img
-                        src="assets/images/honor-ghana-summit-selfie.webp"
+                        src="./assets/images/honor-ghana-summit-selfie.webp"
                         alt="Charity walking group at the summit of Scafell Pike"
                         loading="lazy"
                       />
                     </figure>
                     <figure>
                       <img
-                        src="assets/images/honor-ghana-fundraiser.webp"
+                        src="./assets/images/honor-ghana-fundraiser.webp"
+                        alt="One Nation UK fundraising page for two poultry farms in Ghana"
+                        loading="lazy"
+                      />
+                    </figure>
+                    <div class="honor-raised"><strong>£1,600+</strong><span>raised for Ghana</span></div>
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>Giving back</span><time>Charity challenge</time></div>
+                    <h3>Two Peaks for Two Poultry Farms</h3>
+                    <p>
+                      My brother and I climbed Scafell Pike and Ben Nevis, raising more than £1,600 through
+                      One Nation UK to help fund two poultry farms in Ghana.
+                    </p>
+                    <ul class="honor-tags"><li>Fundraising</li><li>Teamwork</li><li>Endurance</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media honor-media-stack">
+                    <figure>
+                      <img
+                        src="./assets/images/honor-cidx-ctf.webp"
+                        alt="CIDX Europe 2026 Capture The Flag certificate presented to Umar Hussain"
+                        loading="lazy"
+                      />
+                    </figure>
+                    <figure>
+                      <img
+                        src="./assets/images/honor-cidx-participation.webp"
+                        alt="CIDX Europe 2026 Certificate of Participation presented to Umar Hussain"
+                        loading="lazy"
+                      />
+                    </figure>
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>Cybersecurity event</span><time datetime="2026-11">November 2026</time></div>
+                    <h3>London CIDX Europe 2026 CTF Event</h3>
+                    <p>
+                      Participated in hands-on operational technology and industrial cybersecurity
+                      challenges at King’s College London, including the CIDX Europe Capture The Flag event.
+                    </p>
+                    <ul class="honor-tags"><li>CTF</li><li>Industrial cybersecurity</li><li>Teamwork</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media">
+                    <img
+                      src="./assets/images/honor-elevenlabs.webp"
+                      alt="Best Use of ElevenLabs award certificate from the Bradford Agentic AI Hackathon"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>Award winner</span><time datetime="2026-10-03">3 October 2026</time></div>
+                    <h3>Bradford Agentic AI Hackathon Winner</h3>
+                    <p>
+                      Helped build and pitch Groot, an AI-powered mock interview platform, and won the Best
+                      Use of ElevenLabs award for its real-time personalised voice interview experience.
+                    </p>
+                    <ul class="honor-tags"><li>Agentic AI</li><li>ElevenLabs</li><li>Live pitch</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media honor-nomination" aria-label="Becoming Your Best Self Award nomination">
+                    <span>Nominated</span>
+                    <strong>Becoming Your Best Self</strong>
+                    <small>Huddersfield New College · May 2025</small>
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>College recognition</span><time datetime="2025-05">May 2025</time></div>
+                    <h3>Nominated for Becoming Your Best Self Award</h3>
+                    <p>
+                      Nominated in recognition of my personal development, commitment and ability to
+                      balance education, employment and extracurricular responsibilities.
+                    </p>
+                    <ul class="honor-tags"><li>Personal growth</li><li>Commitment</li><li>Balance</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media">
+                    <img
+                      src="./assets/images/honor-muay-thai.webp"
+                      alt="Medals earned through Muay Thai interclub competitions"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>Competition</span><time>2024–2026</time></div>
+                    <h3>Muay Thai Interclub Competitions</h3>
+                    <p>
+                      Took part in eight interclub competitions across several Muay Thai organisations,
+                      developing resilience, composure under pressure and respect for every opponent.
+                    </p>
+                    <ul class="honor-tags"><li>8 interclubs</li><li>Resilience</li><li>Composure</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media">
+                    <img
+                      src="./assets/images/honor-deputy-head.webp"
+                      alt="Deputy Head’s Award presented to Umar Hussain for fundraising"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>Fundraising achievement</span><time datetime="2021-01-27">27 January 2021</time></div>
+                    <h3>Deputy Head’s Award</h3>
+                    <p>
+                      Recognised by Huddersfield Grammar School for an exceptional fundraising effort and
+                      for challenging myself to help other people.
+                    </p>
+                    <ul class="honor-tags"><li>School award</li><li>Community impact</li><li>Initiative</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media honor-yemen" aria-label="Running for Yemen charity campaign">
+                    <span>Running for Yemen</span>
+                    <strong>£2,000</strong>
+                    <small>Raised with my twin brother · 2021</small>
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>Charity campaign</span><time datetime="2021">2021</time></div>
+                    <h3>Running for Yemen</h3>
+                    <p>
+                      My twin brother and I raised £2,000 through the Running for Yemen campaign, using a
+                      personal physical challenge to support people affected by the humanitarian crisis.
+                    </p>
+                    <ul class="honor-tags"><li>£2,000 raised</li><li>Fundraising</li><li>Giving back</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media honor-media-portrait">
+                    <img
+                      src="./assets/images/honor-black-belt.webp"
+                      alt="Karate 1st Dan Black Belt certificate awarded to Umar Hussain"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="honor-copy">
+                    <div class="honor-meta"><span>Martial arts</span><time datetime="2019-09-22">22 September 2019</time></div>
+                    <h3>Karate 1st Dan Black Belt</h3>
+                    <p>
+                      Achieved my 1st Dan after years of martial arts training, building discipline,
+                      perseverance, self-control and a lasting commitment to continuous improvement.
+                    </p>
+                    <ul class="honor-tags"><li>1st Dan</li><li>Discipline</li><li>Perseverance</li></ul>
+                  </div>
+                </article>
+
+                <article class="honor-card" aria-hidden="true" inert>
+                  <div class="honor-media honor-media-gallery">
+                    <figure>
+                      <img
+                        src="./assets/images/honor-ghana-summit-selfie.webp"
+                        alt="Charity walking group at the summit of Scafell Pike"
+                        loading="lazy"
+                      />
+                    </figure>
+                    <figure>
+                      <img
+                        src="./assets/images/honor-ghana-fundraiser.webp"
                         alt="One Nation UK fundraising page for two poultry farms in Ghana"
                         loading="lazy"
                       />
@@ -655,15 +833,54 @@
               </div>
             </div>
 
-            <div class="honors-controls">
-              <div class="honors-counter" aria-hidden="true"><span data-honor-current>01</span><i></i><span data-honor-total>08</span></div>
-              <div class="honors-dots" data-honor-dots aria-label="Choose an achievement"></div>
-              <div class="honors-buttons">
-                <button type="button" data-honor-previous>Previous</button>
-                <button type="button" data-honor-next>Next</button>
+            <div class="honors-controls honors-motion-controls">
+              <span class="honors-counter">8 achievements</span>
+              <label class="honors-motion-toggle" for="honors-pause"><span class="honors-pause-text">Pause motion</span><span class="honors-play-text">Play motion</span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section thm-section" id="tryhackme" aria-labelledby="thm-title">
+        <div class="shell">
+          <div class="section-heading thm-heading">
+            <p class="eyebrow section-index" id="thm-title">06 · TryHackMe</p>
+            <h2 class="section-summary">Hands-on cybersecurity learning.</h2>
+          </div>
+          <div class="thm-panel">
+            <div class="thm-profile">
+              <img class="thm-avatar" src="./assets/images/tryhackme/avatar.jpg" alt="Umar Hussain’s TryHackMe profile picture" width="120" height="120" loading="lazy" />
+              <div class="thm-identity">
+                <p class="eyebrow">TryHackMe profile</p>
+                <h3>AKM074</h3>
+                <p class="thm-handle">0x6 Voyager</p>
+              </div>
+              <a class="thm-profile-link" href="https://tryhackme.com/p/AKM074" target="_blank" rel="noopener">View my TryHackMe profile</a>
+            </div>
+            <div class="thm-stats">
+              <div class="thm-stat">
+                <svg class="thm-flame" viewBox="12 23 67 86" aria-hidden="true" focusable="false">
+                  <defs><clipPath id="thm-flame-shape"><path d="M37 24 C49 32 52 43 54 59 C59 55 63 50 67 45 C69 58 78 68 77 81 C77 97 65 108 46 108 C27 108 14 96 14 79 C13 64 25 57 32 45 C37 36 38 30 37 24 Z"/></clipPath></defs>
+                  <image href="./assets/images/tryhackme/streak-flame.webp" width="87" height="115" clip-path="url(#thm-flame-shape)" />
+                </svg>
+                <div><span>Next streak milestone</span><strong>30 days</strong></div>
+              </div>
+              <div class="thm-stat">
+                <img class="thm-league" src="./assets/images/tryhackme/platinum-league.webp" alt="" />
+                <div><span>Highest league</span><strong>Platinum</strong><small>Highest tier reached</small></div>
               </div>
             </div>
-            <div class="honors-progress" aria-hidden="true"><span></span></div>
+            <div class="thm-badge-section">
+              <div class="thm-badge-heading"><h3>Featured badges</h3><span>Earned on TryHackMe</span></div>
+              <ul class="thm-badges">
+                <li><img src="./assets/images/tryhackme/networking-nerd.png" alt="" /><span>Networking Nerd</span></li>
+                <li><img src="./assets/images/tryhackme/webbed.png" alt="" /><span>Webbed</span></li>
+                <li><img src="./assets/images/tryhackme/streak7.png" alt="" /><span>7 Day Streak</span></li>
+                <li><svg class="thm-web-badge" viewBox="24 23 90 101" aria-hidden="true" focusable="false"><defs><clipPath id="thm-web-shape"><path d="M70 24 L113 48 L113 98 L70 123 L25 98 L25 48 Z" /></clipPath></defs><image href="./assets/images/tryhackme/world-wide-web.webp" width="145" height="195" clip-path="url(#thm-web-shape)" /></svg><span>World Wide Web</span></li>
+                <li><img src="./assets/images/tryhackme/mobile-quiz.png" alt="" /><span>First Mobile Quiz</span></li>
+              </ul>
+            </div>
+            <p class="thm-note">Check out my <a href="https://tryhackme.com/p/AKM074" target="_blank" rel="noopener">TryHackMe profile</a> for my latest streak, league and badges.</p>
           </div>
         </div>
       </section>
@@ -671,7 +888,7 @@
       <section class="section contact" id="contact" aria-labelledby="contact-title">
         <div class="shell contact-layout">
           <div class="reveal">
-            <p class="eyebrow">06 · Contact</p>
+            <p class="eyebrow">07 · Contact</p>
             <h2 id="contact-title">Let’s build what comes next.</h2>
             <p>
               I am open to IT and cybersecurity roles, internships, degree apprenticeships and conversations
@@ -728,9 +945,27 @@
             <section data-dialog-video-section hidden>
               <div class="dialog-section-heading">
                 <div><p class="eyebrow">Project demo</p><h3>See it in action</h3></div>
-                <span>Use the controls to play with sound</span>
+                <span data-dialog-video-hint>Use the controls to play with sound</span>
               </div>
-              <video data-dialog-video controls playsinline preload="metadata"></video>
+              <div class="case-video-player" data-video-player tabindex="0" aria-label="Project video player">
+                <video data-dialog-video playsinline preload="metadata" aria-label="Project demonstration video"></video>
+                <button class="case-video-center" type="button" data-video-center aria-label="Play video">▶</button>
+                <div class="case-video-controls" role="group" aria-label="Video controls">
+                  <input class="case-video-timeline" data-video-seek type="range" min="0" max="1" value="0" step="0.01" aria-label="Video timeline" />
+                  <div class="case-video-actions">
+                    <button type="button" data-video-play aria-label="Play or pause" title="Play / pause">▶</button>
+                    <button type="button" data-video-back aria-label="Rewind 10 seconds" title="Rewind 10 seconds">↶ 10</button>
+                    <button type="button" data-video-forward aria-label="Forward 10 seconds" title="Forward 10 seconds">10 ↷</button>
+                    <div class="case-video-volume">
+                      <button type="button" data-video-mute aria-label="Mute video" title="Mute / unmute">🔊</button>
+                      <input data-video-volume type="range" min="0" max="1" value="1" step="0.05" aria-label="Volume" />
+                    </div>
+                    <span data-video-time>0:00 / 0:00</span>
+                    <button type="button" data-video-fullscreen aria-label="Fullscreen" title="Fullscreen">⛶</button>
+                  </div>
+                </div>
+                <p class="case-video-message" data-video-message role="status" hidden></p>
+              </div>
             </section>
             <section>
               <p class="eyebrow">What I worked on</p>
